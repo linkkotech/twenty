@@ -1,9 +1,9 @@
 import '@fontsource/dm-mono/400.css';
 import '@fontsource/dm-mono/500.css';
-import '@fontsource/inter/400.css';
-import '@fontsource/inter/500.css';
-import '@fontsource/inter/600.css';
-import '@fontsource/inter/700.css';
+import '@fontsource/outfit/400.css';
+import '@fontsource/outfit/500.css';
+import '@fontsource/outfit/600.css';
+import '@fontsource/outfit/700.css';
 
 import { i18n } from '@lingui/core';
 import { I18nProvider } from '@lingui/react';
@@ -105,12 +105,12 @@ const STORYBOOK_DEFAULT_USER_CONTEXT = {
   timeZone: 'UTC',
 };
 
-const INTER_FONT_WEIGHTS = ['400', '500', '600'];
+const OUTFIT_FONT_WEIGHTS = ['400', '500', '600'];
 
-const waitForInterFontLoadedBeforeScreenshot = async () => {
+const waitForOutfitFontLoadedBeforeScreenshot = async () => {
   await Promise.all(
-    INTER_FONT_WEIGHTS.map((weight) =>
-      document.fonts.load(`${weight} 1em Inter`),
+    OUTFIT_FONT_WEIGHTS.map((weight) =>
+      document.fonts.load(`${weight} 1em Outfit`),
     ),
   );
   await document.fonts.ready;
@@ -142,7 +142,7 @@ const preview: Preview = {
     resetJotaiStore();
   },
 
-  loaders: [mswLoader, waitForInterFontLoadedBeforeScreenshot],
+  loaders: [mswLoader, waitForOutfitFontLoadedBeforeScreenshot],
 
   parameters: {
     controls: {

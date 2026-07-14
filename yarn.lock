@@ -7036,6 +7036,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@fontsource/outfit@npm:^5.2.8":
+  version: 5.2.8
+  resolution: "@fontsource/outfit@npm:5.2.8"
+  checksum: 10c0/8ed5b6b18390d7153468b33b875b1572bc57deebe6804d7c87394cc1c7dc74d1a2c5c605fac23780593f84810ccd77b2f79da66c51ec6fd26d1e1bd6430087f9
+  languageName: node
+  linkType: hard
+
 "@gar/promise-retry@npm:^1.0.0, @gar/promise-retry@npm:^1.0.2":
   version: 1.0.3
   resolution: "@gar/promise-retry@npm:1.0.3"
@@ -52870,6 +52877,7 @@ __metadata:
     "@floating-ui/react": "npm:^0.24.3"
     "@fontsource/dm-mono": "npm:^5.2.7"
     "@fontsource/inter": "npm:^5.2.8"
+    "@fontsource/outfit": "npm:^5.2.8"
     "@graphiql/plugin-explorer": "npm:^5.1.2"
     "@graphiql/react": "npm:^0.37.6"
     "@graphql-codegen/cli": "npm:^6.3.1"
